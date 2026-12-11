@@ -44,5 +44,20 @@ Heute habe ich an unserem Unity-Escape-Room weitergearbeitet. Zuerst habe ich ve
 - [ ] Schlüssel Integration überarbeiten.
 
 
+Ich habe mich dazu entschieden, das bisherige Unity-Escape-Room-Projekt zu verwerfen und ein neues Projekt namens DEADCHOICE zu beginnen. Dabei handelt es sich um ein textbasiertes Zombie-Survival-Spiel in C#, welches in der Konsole gespielt wird. Mit diesem Projekt möchte ich meine Kenntnisse in der objektorientierten Programmierung verbessern.
+
+### Planung 11.12.2026
+- [x] Vererbung zwischen Enemy und Zombie implementieren
+- [x] Zufälligen Angriffsschaden mit Random erstellen
+- [x] Geschichte beim Öffnen der Haustür erstellen
+- [x] Entscheidungsmöglichkeiten beim Türspion integrieren
+
+Heute habe ich die Vererbung zwischen der Enemy- und Zombie-Klasse umgesetzt und einen zufälligen Angriffsschaden mithilfe von Random erstellt. Anschliessend habe ich die Geschichte beim Öffnen der Haustür und beim Schauen durch den Türspion weiterentwickelt. Dabei habe ich gelernt, wie ich Methoden aus einer Oberklasse wiederverwenden und dadurch doppelten Code vermeiden kann. In Zukunft möchte ich besonders auf eine saubere Klassenstruktur und die Wiederverwendbarkeit meiner Methoden achten.
+
+### Planung 18.12.2026
+- [ ] Inventarsystem zum Aufnehmen und Verwenden von Gegenständen entwickeln
+- [ ] Entscheidungsbaum und Geschichte weiterentwickeln
+- [ ] Unit Tests für das Kampfsystem erstellen
+
 ## Lernperiode Reflexion
 
